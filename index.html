@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Showroom Tour + AI</title>
+
+  <!-- Retell Chat Widget -->
+  <script
+    id="retell-widget"
+    src="https://dashboard.retellai.com/retell-widget.js"
+    type="module"
+    data-public-key="public_key_9f110374474bf974c9ca1"
+    data-agent-id="agent_1505f6919fdd1cbf4d60d8ec8e
+    data-agent-version="0"
+    data-widget="chat"
+    data-title="Car Assistant"
+    data-bot-name="Showroom AI"
+    data-popup-message="Hi! Ask me about this car 🚗"
+    data-color="#2B6CB0"
+    data-auto-open="false"
+  ></script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+    iframe {
+      width: 100%;
+      height: 80vh;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Matterport Tour -->
+  <iframe
+    src="https://my.matterport.com/show/?m=qiSZfEeKQfU"
+    allowfullscreen
+    allow="xr-spatial-tracking">
+  </iframe>
+
+  <!-- Optional JS to auto-open chatbot on click -->
+  <script>
+    // Example: auto-open chat when user clicks a car
+    // Replace this with your logic or SDK if needed
+    function openChatForCar(carModel) {
+      if (window.retellWidget) {
+        window.retellWidget.open({
+          data: { car: carModel }
+        });
+      }
+    }
+  </script>
+
+</body>
+</html>
